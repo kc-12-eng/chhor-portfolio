@@ -1,6 +1,14 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "kind": "PULL",
+      "date": "2026-11-29",
+      "source": "Cisco · Documentation IR1000",
+      "title": "Échange de clés post-quantique pour les VPN industriels",
+      "summary": "Le guide du 30 septembre 2026 décrit la combinaison de Diffie-Hellman et ML-KEM sur les routeurs IoT sous IOS XE 26.2.1, ainsi que le renouvellement des clés IPsec avec PFS. La fonctionnalité ne fournit pas d’authentification post-quantique des pairs. Il s’agit d’une documentation constructeur, non d’un nouveau standard.",
+      "url": "https://www.cisco.com/c/en/us/td/docs/IIOT/routers/ir1000-series/config-guide/cisco-ir1000-g2-scg/m-post-quantum-cryptography.html"
+    },
     {
       "kind": "PULL",
       "date": "2026-11-28",
