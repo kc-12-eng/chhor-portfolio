@@ -1,6 +1,14 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "kind": "PULL",
+      "date": "2026-11-30",
+      "source": "IETF / IPSECME",
+      "title": "Authentification hybride des VPN IKEv2 par certificats composites",
+      "summary": "Le draft de groupe version 01 du 2 novembre 2026 propose de combiner ML-DSA et une signature classique dans un certificat composite pour authentifier les pairs IKEv2. Il prévoit la fragmentation des messages d’authentification volumineux. Ce mécanisme reste en cours de normalisation et ne constitue pas un RFC publié.",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-ipsecme-pq-hybrid-auth/"
+    },
     {
       "kind": "PULL",
       "date": "2026-11-29",
