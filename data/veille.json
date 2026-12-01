@@ -1,6 +1,14 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
+    {
+      "kind": "PULL",
+      "date": "2026-12-01",
+      "source": "IETF / IPSECME",
+      "title": "Signatures post-quantiques pour authentifier les pairs IKEv2",
+      "summary": "Le draft de groupe version 12 décrit l’intégration des signatures ML-DSA et SLH-DSA dans IKEv2. Le document est en attente de traitement par le RFC Editor ; les algorithmes sont normalisés par le NIST, mais leur intégration IKEv2 n’est pas encore un RFC publié.",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-ipsecme-ikev2-pqc-auth/"
+    },
     {
       "kind": "PULL",
       "date": "2026-11-30",
@@ -88,6 +96,14 @@
       "title": "Expérimentation transatlantique associant IPsec et cryptographie post-quantique",
       "summary": "Le 20 novembre 2026, la publication décrit une démonstration de réseau de recherche combinant distribution quantique de clés sur des liaisons locales et ML-KEM sur les longues distances, avec des tunnels IPsec. Il s’agit d’une expérimentation, non d’un nouveau standard IKEv2.",
       "url": "https://quantumcomputingreport.com/international-consortium-demonstrates-8000-km-hybrid-qkd-and-post-quantum-network-linking-europe-and-the-u-s-at-sc26/"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-11-17",
+      "source": "Matrice Digitale · Google Alertes",
+      "title": "Rocky Linux 10.3 étend la prise en charge post-quantique des VPN",
+      "summary": "L’article du 17 novembre 2026 décrit Libreswan 5.4 et la prise en charge de ML-KEM-768 et ML-KEM-1024 dans IKEv2, ainsi que des échanges multiples selon RFC 9370. Il s’agit d’une évolution logicielle, non d’un nouveau standard.",
+      "url": "https://www.matricedigitale.it/2026/11/17/rocky-linux-10-3-novita-sicurezza-compatibilita/"
     }
   ]
 }
