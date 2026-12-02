@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "kind": "PULL",
+      "date": "2026-12-02",
+      "source": "IETF / IPSECME",
+      "title": "Authentification hybride IKEv2 avec deux certificats distincts",
+      "summary": "Le draft individuel version 00 du 2 novembre 2026 propose un certificat classique et un certificat post-quantique par pair, avec validation des deux chaînes de certification. Cette proposition est distincte de celle utilisant un certificat composite et ne constitue pas un standard publié.",
+      "url": "https://datatracker.ietf.org/doc/html/draft-hu-ipsecme-pqt-hybrid-auth-with-sep-cert-00"
+    },
     {
       "kind": "PULL",
       "date": "2026-12-01",
@@ -8,6 +16,14 @@
       "title": "Signatures post-quantiques pour authentifier les pairs IKEv2",
       "summary": "Le draft de groupe version 12 décrit l’intégration des signatures ML-DSA et SLH-DSA dans IKEv2. Le document est en attente de traitement par le RFC Editor ; les algorithmes sont normalisés par le NIST, mais leur intégration IKEv2 n’est pas encore un RFC publié.",
       "url": "https://datatracker.ietf.org/doc/html/draft-ietf-ipsecme-ikev2-pqc-auth/"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-01",
+      "source": "DegroupTest · Google Alertes",
+      "title": "Retrait d’IKEv2 chez ExpressVPN et transition post-quantique",
+      "summary": "L’article du 30 novembre 2026 rapporte que le fournisseur a retiré IKEv2, notamment en raison des difficultés à intégrer la PQC dans ses implémentations. Cette décision commerciale ne remet pas en cause la possibilité d’échanges de clés multiples prévue par la RFC 9370.",
+      "url": "https://www.degrouptest.com/actualite/expressvpn-abandonne-un-protocole-vpn-historique-pourquoi-ikev2-perd-du-terrain"
     },
     {
       "kind": "PULL",
