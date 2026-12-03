@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "kind": "PULL",
+      "date": "2026-12-03",
+      "source": "IETF / IPSECME",
+      "title": "Séparation des transports IKEv2 et ESP pour les échanges post-quantiques",
+      "summary": "Le draft de groupe version 09 du 1er décembre 2026 propose de transporter les messages IKEv2 volumineux sur TCP tout en conservant un transport non fiable pour ESP, afin de limiter les problèmes de performance des tunnels IPsec. Il propose une mise à jour de la RFC 9329 et ne constitue pas encore un standard publié.",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-ipsecme-ikev2-reliable-transport-09"
+    },
     {
       "kind": "PULL",
       "date": "2026-12-02",
