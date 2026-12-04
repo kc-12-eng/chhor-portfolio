@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
       "kind": "PULL",
@@ -32,6 +32,14 @@
       "title": "Retrait d’IKEv2 chez ExpressVPN et transition post-quantique",
       "summary": "L’article du 30 novembre 2026 rapporte que le fournisseur a retiré IKEv2, notamment en raison des difficultés à intégrer la PQC dans ses implémentations. Cette décision commerciale ne remet pas en cause la possibilité d’échanges de clés multiples prévue par la RFC 9370.",
       "url": "https://www.degrouptest.com/actualite/expressvpn-abandonne-un-protocole-vpn-historique-pourquoi-ikev2-perd-du-terrain"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-01",
+      "source": "iThome · Google Alertes",
+      "title": "VPN post-quantiques : l’authentification reste en retrait",
+      "summary": "L’article du 30 novembre 2026 présente une étude de MITRE fondée sur les informations publiques disponibles en juillet. Plusieurs fournisseurs intègrent ML-KEM ou des échanges hybrides via IKE/IPsec ou TLS, mais l’authentification post-quantique des extrémités reste à développer. Il s’agit d’un bilan de maturité, non d’un standard.",
+      "url": "https://www.ithome.com.tw/news/180844"
     },
     {
       "kind": "PULL",
