@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "kind": "PUSH",
+      "date": "2026-12-08",
+      "source": "Cisco Blogs",
+      "title": "Audit des VPN IPsec avant la migration post-quantique",
+      "summary": "Le guide du 4 décembre 2026 recommande de vérifier les algorithmes réellement négociés par IKEv2, en distinguant établissement des clés, authentification des pairs et chiffrement du trafic. Il préconise des tests d’interopérabilité et de repli avant déploiement. Il s’agit de recommandations constructeur, non d’un standard.",
+      "url": "https://blogs.cisco.com/networking/map-the-cryptography-in-your-cisco-network-a-pqc-field-guide"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-08",
+      "source": "Computers (MDPI)",
+      "title": "Estimation du coût des échanges IKEv2 post-quantiques",
+      "summary": "L’étude du 1er décembre 2026 modélise un aller-retour supplémentaire pour un échange hybride selon RFC 9370 et une sensibilité accrue aux pertes de paquets lors de l’authentification post-quantique. Les résultats IPsec/IKEv2 sont des estimations analytiques, non des mesures sur des tunnels réels ni un nouveau standard.",
+      "url": "https://www.mdpi.com/2073-431x/15/12/892"
+    },
     {
       "kind": "PULL",
       "date": "2026-12-03",
