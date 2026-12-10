@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "kind": "PULL",
+      "date": "2026-12-10",
+      "source": "strongSwan",
+      "title": "strongSwan 6.2.0 introduit les signatures post-quantiques pour IKEv2",
+      "summary": "La version publiée le 7 décembre 2026 ajoute ML-DSA (FIPS 204) pour les certificats X.509 et l’authentification IKEv2, ainsi que des signatures composites associant ML-DSA à un algorithme classique. La taille des messages peut nécessiter un ajustement des limites de réception. Il s’agit d’une évolution logicielle, non d’un nouveau standard IKEv2.",
+      "url": "https://strongswan.org/blog/2026/12/07/strongswan-6.2.0-released.html"
+    },
     {
       "kind": "PUSH",
       "date": "2026-12-08",
