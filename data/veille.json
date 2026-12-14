@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "kind": "PULL",
+      "date": "2026-12-14",
+      "source": "IETF Datatracker / NSA",
+      "title": "Profil IPsec CNSA 2.0 : nouvelle révision du projet",
+      "summary": "Le draft individuel version 06 du 8 décembre 2026 prévoit un échange classique suivi de ML-KEM-1024 dans IKEv2, une authentification ML-DSA-87 et AES-256-GCM pour ESP. Destiné aux systèmes de sécurité nationale américains, ce projet informatif vise à remplacer la RFC 9206 ; il ne constitue pas un standard IETF.",
+      "url": "https://datatracker.ietf.org/doc/html/draft-guthrie-cnsa2-ipsec-profile-06"
+    },
     {
       "kind": "PULL",
       "date": "2026-12-10",
@@ -8,6 +16,14 @@
       "title": "strongSwan 6.2.0 introduit les signatures post-quantiques pour IKEv2",
       "summary": "La version publiée le 7 décembre 2026 ajoute ML-DSA (FIPS 204) pour les certificats X.509 et l’authentification IKEv2, ainsi que des signatures composites associant ML-DSA à un algorithme classique. La taille des messages peut nécessiter un ajustement des limites de réception. Il s’agit d’une évolution logicielle, non d’un nouveau standard IKEv2.",
       "url": "https://strongswan.org/blog/2026/12/07/strongswan-6.2.0-released.html"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-08",
+      "source": "Silicon.fr",
+      "title": "Cloudflare prévoit de compléter la migration post-quantique de ses connexions IPsec",
+      "summary": "L’article du 7 décembre 2026 indique que Cloudflare One prend déjà en charge les échanges de clés post-quantiques sur ses accès IPsec et prévoit la prise en charge de certificats post-quantiques. La migration globale est annoncée pour fin 2027 ; il s’agit d’une feuille de route constructeur, non d’un standard.",
+      "url": "https://www.silicon.fr/cybersecurite-1371/post-quantique-cloudflare-avance-sa-migration-complete-a-230900"
     },
     {
       "kind": "PUSH",
