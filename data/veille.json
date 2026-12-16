@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "kind": "PUSH",
+      "date": "2026-12-15",
+      "source": "Cisco Blogs",
+      "title": "Déploiement progressif de la PQC sur les VPN WAN Cisco",
+      "summary": "Le billet du 9 décembre 2026 présente ML-KEM pour les VPN IKEv2/IPsec sur les routeurs Cisco 8000 sous IOS XE 26.1 et ML-DSA pour leur authentification PKI sous 26.2.2. Cisco recommande de tester les deux extrémités et les mécanismes de repli. Il s’agit d’une feuille de route constructeur, non d’un standard IETF.",
+      "url": "https://blogs.cisco.com/networking/understanding-quantum-risk-and-the-role-of-pqc-in-the-wan"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-15",
+      "source": "Sophos",
+      "title": "Sophos prévoit une migration post-quantique progressive des VPN IPsec",
+      "summary": "Sophos prévoit d’introduire les clés prépartagées post-quantiques dans IKEv2 selon RFC 8784, puis les échanges hybrides ML-KEM pour IPsec en s’appuyant sur RFC 9242 et RFC 9370. Ces fonctionnalités VPN sont annoncées dans une feuille de route et non présentées comme déjà disponibles.",
+      "url": "https://www.sophos.com/en-us/blog/getting-ready-for-post-quantum-cryptography-what-sophos-firewall-customers-can-do-today"
+    },
     {
       "kind": "PULL",
       "date": "2026-12-14",
