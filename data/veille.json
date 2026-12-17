@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "kind": "PUSH",
+      "date": "2026-12-15",
+      "source": "Quantum Computing Report",
+      "title": "Une passerelle VPN IPsec post-quantique disponible sur deux clouds",
+      "summary": "L’article du 10 décembre 2026 rapporte la disponibilité commerciale d’eShield-Q sur AWS et Google Cloud. La passerelle annonce des échanges IKEv2 hybrides avec ML-KEM, des clés prépartagées post-quantiques et des certificats ML-DSA ou SLH-DSA. Il s’agit d’une annonce produit, non d’un nouveau standard ni d’une validation indépendante.",
+      "url": "https://quantumcomputingreport.com/quantum-emotion-lists-eshield-q-post-quantum-vpn-gateway-on-aws-marketplace-and-google-cloud-marketplace/"
+    },
     {
       "kind": "PUSH",
       "date": "2026-12-15",
