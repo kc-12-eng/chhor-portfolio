@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "kind": "PUSH",
+      "date": "2026-12-15",
+      "source": "Security Boulevard",
+      "title": "Fortinet présente les coûts de performance des VPN IPsec post-quantiques",
+      "summary": "Un compte rendu du Security Field Day rapporte des essais Fortinet associant Diffie-Hellman et ML-KEM, avec un compromis favorable pour ML-KEM-768. Les certificats ML-DSA ralentissent l’établissement des tunnels ; ces résultats constructeur ne constituent pas une validation indépendante.",
+      "url": "https://securityboulevard.com/2026/12/a-quantum-of-solace-with-fortinet/"
+    },
     {
       "kind": "PUSH",
       "date": "2026-12-15",
