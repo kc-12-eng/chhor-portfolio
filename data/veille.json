@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "kind": "PUSH",
+      "date": "2026-12-22",
+      "source": "Cisco Blogs",
+      "title": "Cisco Secure Access prévoit des tunnels IPsec post-quantiques en 2027",
+      "summary": "Le billet du 22 décembre prévoit pour avril 2027 une protection post-quantique des tunnels IPsec provenant de pare-feu et équipements SD-WAN compatibles. Il s’agit d’un objectif constructeur susceptible de changer, non d’une fonctionnalité déjà disponible ni d’un standard.",
+      "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-22",
+      "source": "Ideco / Habr",
+      "title": "Ideco NGFW Novum 24.4 intègre les échanges hybrides IKEv2",
+      "summary": "Le constructeur décrit le 17 décembre des profils IPsec associant un échange classique à ML-KEM-768 ou ML-KEM-1024 selon le mécanisme de la RFC 9370. Le recours à ML-KEM peut être imposé ; les signatures restent classiques. Il s’agit d’une évolution produit.",
+      "url": "https://habr.com/ru/companies/ideco/articles/1121048/"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-22",
+      "source": "IT for Business",
+      "title": "Renforcement transitoire des algorithmes classiques et hybridation IPsec",
+      "summary": "L’article du 22 décembre relaie les recommandations de l’ANSSI : accélérer les échanges hybrides, notamment pour IPsec, et renforcer transitoirement les paramètres classiques avec des courbes d’au moins 384 bits et RSA d’au moins 3072 bits. Ces recommandations ne constituent pas un nouveau standard.",
+      "url": "https://www.itforbusiness.fr/anssi-cryptographie-post-quantique-rsa-ecc-111384-111384"
+    },
     {
       "kind": "PUSH",
       "date": "2026-12-15",
