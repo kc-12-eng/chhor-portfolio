@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
     {
       "kind": "PUSH",
@@ -24,6 +24,14 @@
       "title": "Renforcement transitoire des algorithmes classiques et hybridation IPsec",
       "summary": "L’article du 22 décembre relaie les recommandations de l’ANSSI : accélérer les échanges hybrides, notamment pour IPsec, et renforcer transitoirement les paramètres classiques avec des courbes d’au moins 384 bits et RSA d’au moins 3072 bits. Ces recommandations ne constituent pas un nouveau standard.",
       "url": "https://www.itforbusiness.fr/anssi-cryptographie-post-quantique-rsa-ecc-111384-111384"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-22",
+      "source": "Cisco Blogs",
+      "title": "Migration progressive des VPN WAN avec échange hybride IKEv2",
+      "summary": "Le billet du 21 décembre 2026 explique que les routeurs Cisco compatibles peuvent combiner ML-KEM et Diffie-Hellman dans IKEv2. Lorsque le mode hybride est facultatif, un pair incompatible entraîne un retour à l’échange classique. Il s’agit d’une description constructeur, non d’un nouveau standard.",
+      "url": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift"
     },
     {
       "kind": "PUSH",
