@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "kind": "PULL",
+      "date": "2026-12-25",
+      "source": "IETF / IPSECME",
+      "title": "Nouvelle révision du transport séparé pour IKEv2 et ESP",
+      "summary": "Le draft de groupe version 10 du 23 décembre 2026 précise les modes de transport TCP pour les échanges IKEv2 hybrides ou exclusivement post-quantiques, tout en permettant de conserver ESP sur IP ou UDP. Il propose une mise à jour de la RFC 9329 et reste un projet de standard, non un RFC publié.",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-ipsecme-ikev2-reliable-transport-10"
+    },
     {
       "kind": "PUSH",
       "date": "2026-12-22",
