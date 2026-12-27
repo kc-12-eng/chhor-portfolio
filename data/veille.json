@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "items": [
     {
       "kind": "PULL",
@@ -8,6 +8,22 @@
       "title": "Nouvelle révision du transport séparé pour IKEv2 et ESP",
       "summary": "Le draft de groupe version 10 du 23 décembre 2026 précise les modes de transport TCP pour les échanges IKEv2 hybrides ou exclusivement post-quantiques, tout en permettant de conserver ESP sur IP ou UDP. Il propose une mise à jour de la RFC 9329 et reste un projet de standard, non un RFC publié.",
       "url": "https://datatracker.ietf.org/doc/html/draft-ietf-ipsecme-ikev2-reliable-transport-10"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-22",
+      "source": "Palo Alto Networks",
+      "title": "Prioriser la migration post-quantique des VPN IPsec site à site",
+      "summary": "Dans son billet du 16 décembre 2026, le constructeur classe les VPN IPsec site à site parmi les usages cryptographiques prioritaires et recommande de supprimer les mécanismes de repli classiques après migration. Il considère ML-KEM-768 comme une alternative acceptable à ML-KEM-1024 ; cet avis constructeur ne modifie pas les standards.",
+      "url": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-22",
+      "source": "Quantum Computing Report",
+      "title": "Démonstration IPsec 5G combinant ML-KEM et des primitives quantiques expérimentales",
+      "summary": "Le compte rendu du 15 décembre 2026 décrit un tunnel IPsec de collecte 5G associant ML-KEM à un mécanisme expérimental QA-KEM. Une analyse cryptographique de ce dernier reste prévue ; la démonstration ne constitue pas un nouveau standard.",
+      "url": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/"
     },
     {
       "kind": "PUSH",
