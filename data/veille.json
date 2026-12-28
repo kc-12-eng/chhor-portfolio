@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
     {
       "kind": "PULL",
@@ -56,6 +56,14 @@
       "title": "Migration progressive des VPN WAN avec échange hybride IKEv2",
       "summary": "Le billet du 21 décembre 2026 explique que les routeurs Cisco compatibles peuvent combiner ML-KEM et Diffie-Hellman dans IKEv2. Lorsque le mode hybride est facultatif, un pair incompatible entraîne un retour à l’échange classique. Il s’agit d’une description constructeur, non d’un nouveau standard.",
       "url": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-22",
+      "source": "Oracle Security Blog",
+      "title": "Oracle accélère sa feuille de route pour les échanges IKEv2 hybrides",
+      "summary": "Dans son billet du 16 décembre 2026, Oracle présente une stratégie combinant des mécanismes classiques et post-quantiques dans IKEv2, avec des options exclusivement post-quantiques en préparation. Cette orientation constructeur ne confirme pas la disponibilité de ces options sur ses passerelles VPN et ne constitue pas un standard.",
+      "url": "https://blogs.oracle.com/security/post-quantum-cryptography-at-oracle-accelerating-our-path-together"
     },
     {
       "kind": "PUSH",
