@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "kind": "PULL",
@@ -64,6 +64,14 @@
       "title": "Oracle accélère sa feuille de route pour les échanges IKEv2 hybrides",
       "summary": "Dans son billet du 16 décembre 2026, Oracle présente une stratégie combinant des mécanismes classiques et post-quantiques dans IKEv2, avec des options exclusivement post-quantiques en préparation. Cette orientation constructeur ne confirme pas la disponibilité de ces options sur ses passerelles VPN et ne constitue pas un standard.",
       "url": "https://blogs.oracle.com/security/post-quantum-cryptography-at-oracle-accelerating-our-path-together"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-22",
+      "source": "Linuxiac",
+      "title": "IPFire étend les échanges de clés hybrides des VPN",
+      "summary": "L’article du 19 décembre 2026 présente IPFire 2.29 Core Update 207, qui ajoute la combinaison ML-KEM-1024 et Curve448 pour les échanges de clés VPN et améliore le suivi des tunnels IPsec. Cette évolution logicielle est confirmée par les notes de version IPFire ; elle ne constitue pas un nouveau standard.",
+      "url": "https://linuxiac.com/ipfire-linux-firewall-replaces-collectd-with-its-own-telemetry-engine/"
     },
     {
       "kind": "PUSH",
