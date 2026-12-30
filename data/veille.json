@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "kind": "PULL",
+      "date": "2026-12-30",
+      "source": "IETF Datatracker",
+      "title": "Proposition de profil IKEv2 exclusivement post-quantique pour réseaux fermés",
+      "summary": "Le draft individuel version 00 du 30 décembre 2026 propose ML-KEM-1024 pour les échanges de clés et ML-DSA-87 pour l’authentification, sans repli classique, entre passerelles connues. Une clé symétrique de groupe peut compléter la protection ESP. Cette proposition informative n’est pas un standard IETF.",
+      "url": "https://datatracker.ietf.org/doc/html/draft-isaakian-ipsecme-ikev2-pqr-00"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-29",
+      "source": "Fierce Network",
+      "title": "Les contraintes matérielles freinent la migration post-quantique des pare-feu IPsec",
+      "summary": "L’article du 29 décembre 2026 rapporte que certains pare-feu IPsec de Lumen ne disposent pas du matériel nécessaire pour exécuter ML-KEM. Les témoignages d’opérateurs soulignent les enjeux de renouvellement des équipements et de débit lors de la migration PQC.",
+      "url": "https://www.fierce-network.com/broadband/q-day-coming-telcos-2027-purchases-will-decide-whos-ready"
+    },
+    {
+      "kind": "PUSH",
+      "date": "2026-12-29",
+      "source": "Tenable",
+      "title": "Contrôle de conformité des VPN IKEv2 avec clés prépartagées post-quantiques",
+      "summary": "Le contrôle CIS Palo Alto Firewall 11 v1.2.0 relayé par Tenable recommande les PPK selon RFC 8784 et leur négociation obligatoire lorsque les deux pairs sont compatibles. Il s’agit d’un contrôle de configuration, non d’un nouveau standard.",
+      "url": "https://www.tenable.com/audits/items/CIS_Palo_Alto_Firewall_11_Benchmark_v1.2.0_L2.audit%3Aa71fbf9bac7e7ce04954f69814c21844"
+    },
     {
       "kind": "PULL",
       "date": "2026-12-25",
